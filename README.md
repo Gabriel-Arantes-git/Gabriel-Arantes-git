@@ -58,16 +58,6 @@ Os projetos completos, com detalhes, estão no [portfólio](https://arantes.swit
 <img src="./assets/divider.svg" width="100%" alt=""/>
 </div>
 
-<h2 align="center"><code>~</code>&nbsp; Métricas</h2>
-
-<div align="center">
-
-<img height="170em" src="https://github-readme-stats.vercel.app/api?username=Gabriel-Arantes-git&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&bg_color=FEEFDC&title_color=3F1116&text_color=64343C&icon_color=ED324E" alt="estatísticas do GitHub"/>
-&nbsp;
-<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gabriel-Arantes-git&layout=compact&hide_border=true&langs_count=8&bg_color=FEEFDC&title_color=3F1116&text_color=64343C" alt="linguagens mais usadas"/>
-
-</div>
-
 <div align="center">
 <img src="./assets/divider.svg" width="100%" alt=""/>
 </div>
